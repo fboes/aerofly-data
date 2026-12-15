@@ -1876,6 +1876,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          111.573056,
+          40.479722,
+          1038.4536
+        ]
+      },
+      "properties": {
+        "title": "ZBHH",
+        "type": "large_airport",
+        "description": "Hohhot Shengle International Airport",
+        "elevation": 3407,
+        "municipality": "Hohhot",
+        "fileSize": 1888,
+        "marker-symbol": "airport",
+        "marker-color": "#5e6eba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.04616,
           73.006101,
           21.945600000000002
@@ -2751,6 +2772,27 @@
         "fileSize": 872,
         "marker-symbol": "airport",
         "marker-color": "#555555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.511002,
+          49.468102,
+          700.4304000000001
+        ]
+      },
+      "properties": {
+        "title": "CYDC",
+        "type": "closed",
+        "description": "Princeton Airport",
+        "elevation": 2298,
+        "municipality": "Town of Princeton",
+        "fileSize": 880,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -7525,15 +7567,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.60199737548828,
-          49.46310043334961,
+          -119.601997,
+          49.4631,
           344.11920000000003
         ]
       },
       "properties": {
         "title": "CYYF",
         "type": "medium_airport",
-        "description": "Penticton Airport",
+        "description": "Penticton Regional Airport",
         "elevation": 1129,
         "municipality": "Penticton",
         "fileSize": 1128,
@@ -16504,6 +16546,115 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.15034,
+          51.0872,
+          8.2296
+        ]
+      },
+      "properties": {
+        "title": "EGDC",
+        "type": "large_airbase",
+        "description": "Royal Marines Base Chivenor",
+        "elevation": 27,
+        "municipality": "Chivenor, Devon",
+        "fileSize": 1216,
+        "marker-symbol": "airport",
+        "marker-color": "#555555",
+        "isMilitary": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.74741,
+          51.152199,
+          124.0536
+        ]
+      },
+      "properties": {
+        "title": "EGDM",
+        "type": "large_airbase",
+        "description": "MoD Boscombe Down",
+        "elevation": 407,
+        "municipality": "Salisbury, Wiltshire",
+        "fileSize": 1216,
+        "marker-symbol": "airport",
+        "marker-color": "#555555",
+        "isMilitary": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.75425,
+          51.2472,
+          138.9888
+        ]
+      },
+      "properties": {
+        "title": "EGDN",
+        "type": "medium_airport",
+        "description": "Netheravon Airfield",
+        "elevation": 456,
+        "municipality": "Salisbury, Wiltshire",
+        "fileSize": 1200,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.25571,
+          50.086102,
+          81.3816
+        ]
+      },
+      "properties": {
+        "title": "EGDR",
+        "type": "large_airbase",
+        "description": "RNAS Culdrose",
+        "elevation": 267,
+        "municipality": "Helston, Cornwall",
+        "fileSize": 1240,
+        "marker-symbol": "airport",
+        "marker-color": "#555555",
+        "isMilitary": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.938443,
+          50.964283,
+          46.0248
+        ]
+      },
+      "properties": {
+        "title": "EGDI",
+        "type": "large_airbase",
+        "description": "RNAS Merryfield",
+        "elevation": 151,
+        "municipality": "Ilminster, Somerset",
+        "fileSize": 1240,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777",
+        "isMilitary": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -3.433254,
           51.405229,
           49.6824
@@ -16705,7 +16856,7 @@
         "type": "medium_airport",
         "description": "Oban Airport",
         "elevation": 20,
-        "municipality": "North Connel",
+        "municipality": "North Connel, Argyll and Bute",
         "fileSize": 1128,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
@@ -16842,6 +16993,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.55694,
+          52.115299,
+          130.4544
+        ]
+      },
+      "properties": {
+        "title": "EGFA",
+        "type": "medium_airport",
+        "description": "Aberporth Airport",
+        "elevation": 428,
+        "municipality": "Aberporth",
+        "fileSize": 1184,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.12358,
+          52.811699,
+          9.144
+        ]
+      },
+      "properties": {
+        "title": "EGFD",
+        "type": "large_airport",
+        "description": "Llanbedr Airfield",
+        "elevation": 30,
+        "municipality": "Llanbedr",
+        "fileSize": 1288,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.9611101150512695,
           51.833099365234375,
           48.4632
@@ -16898,6 +17091,27 @@
         "fileSize": 1184,
         "marker-symbol": "airport",
         "marker-color": "#555555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.31222,
+          51.713902,
+          4.572
+        ]
+      },
+      "properties": {
+        "title": "EGFP",
+        "type": "small_airport",
+        "description": "Pembrey West Wales Airport",
+        "elevation": 15,
+        "municipality": "Pembrey, Carmarthenshire",
+        "fileSize": 1008,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -17104,7 +17318,7 @@
         "type": "large_airport",
         "description": "Cornwall Airport Newquay",
         "elevation": 390,
-        "municipality": "Newquay",
+        "municipality": "Newquay, Cornwall",
         "fileSize": 1464,
         "marker-symbol": "airport",
         "marker-color": "#555555"
@@ -17988,7 +18202,7 @@
         "type": "medium_airport",
         "description": "Benbecula Airport",
         "elevation": 19,
-        "municipality": "Balivanich",
+        "municipality": "Balivanich, Eilean Siar",
         "fileSize": 1176,
         "marker-symbol": "airport",
         "marker-color": "#555555"
@@ -18051,10 +18265,31 @@
         "type": "medium_airport",
         "description": "Barra Airport",
         "elevation": 5,
-        "municipality": "Eoligarry",
+        "municipality": "Eoligarry, Eilean Siar",
         "fileSize": 1128,
         "marker-symbol": "airport",
         "marker-color": "#555555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.864586,
+          57.516836,
+          45.72
+        ]
+      },
+      "properties": {
+        "title": "EGPS",
+        "type": "private_airfield",
+        "description": "Longside Airfield",
+        "elevation": 150,
+        "municipality": "Peterhead",
+        "fileSize": 0,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -18104,8 +18339,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.85385,
-          60.7472,
+          -0.853775,
+          60.746716,
           18.8976
         ]
       },
@@ -20637,7 +20872,7 @@
       "properties": {
         "title": "ENGM",
         "type": "large_airport",
-        "description": "Oslo-Gardermoen International Airport",
+        "description": "Oslo Airport",
         "elevation": 681,
         "municipality": "Oslo (Gardermoen)",
         "fileSize": 1552,
@@ -37757,8 +37992,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.7752990723,
-          26.1525993347,
+          -81.775299,
+          26.152599,
           2.4384
         ]
       },
@@ -38936,8 +39171,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.4077987671,
-          37.207599639899996,
+          -80.407799,
+          37.2076,
           649.8336
         ]
       },
@@ -42710,7 +42945,7 @@
       "properties": {
         "title": "KCOS",
         "type": "large_airport",
-        "description": "City of Colorado Springs Municipal Airport",
+        "description": "Colorado Springs Airport",
         "elevation": 6187,
         "municipality": "Colorado Springs",
         "fileSize": 1336,
@@ -57828,8 +58063,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.049797058105,
-          35.570499420166,
+          -77.049797,
+          35.570499,
           11.5824
         ]
       },
@@ -76353,8 +76588,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          15.6861,
-          46.4799,
+          15.686131,
+          46.479861,
           267.0048
         ]
       },
@@ -76704,7 +76939,7 @@
         "municipality": "Karlovy Vary",
         "fileSize": 1048,
         "marker-symbol": "airport",
-        "marker-color": "#5e6eba"
+        "marker-color": "#555555"
       }
     },
     {
@@ -77665,16 +77900,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.317058,
-          47.146654,
-          289.56
+          16.316667,
+          47.147222,
+          289.2552
         ]
       },
       "properties": {
         "title": "LOGG",
         "type": "large_airport",
         "description": "Punitz-Güssing Airfield",
-        "elevation": 950,
+        "elevation": 949,
         "municipality": "Punitz",
         "fileSize": 1248,
         "marker-symbol": "airfield",
@@ -78043,8 +78278,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.344,
-          47.260201,
+          11.343889,
+          47.260278,
           581.2536
         ]
       },
@@ -78191,8 +78426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.221838,
-          47.836933,
+          16.220278,
+          47.839722,
           284.988
         ]
       },
@@ -78212,16 +78447,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          16.114016,
-          48.319247,
-          174.95520000000002
+          16.113333,
+          48.320278,
+          175.56480000000002
         ]
       },
       "properties": {
         "title": "LOXT",
         "type": "large_airbase",
         "description": "Brumowski  Air Base",
-        "elevation": 574,
+        "elevation": 576,
         "municipality": "Tulln an der Donau",
         "fileSize": 1608,
         "marker-symbol": "airfield",
@@ -82035,14 +82270,14 @@
         "coordinates": [
           25.883302,
           40.204498,
-          22.250400000000003
+          25.6032
         ]
       },
       "properties": {
         "title": "LTFK",
         "type": "small_airport",
         "description": "Gökçeada Airport",
-        "elevation": 73,
+        "elevation": 84,
         "municipality": "Gökçeada",
         "fileSize": 1048,
         "marker-symbol": "airfield",
@@ -85644,8 +85879,8 @@
         "elevation": 52,
         "municipality": "Panamá City",
         "fileSize": 1008,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
+        "marker-symbol": "airport",
+        "marker-color": "#555555"
       }
     },
     {
@@ -86872,8 +87107,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.3912963867,
-          26.745300293,
+          -77.391296,
+          26.7453,
           2.4384
         ]
       },
@@ -87208,8 +87443,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.268621,
-          23.582317,
+          -75.268873,
+          23.58303,
           3.048
         ]
       },
@@ -87985,8 +88220,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.36099243164062,
-          -22.434099197387695,
+          -151.36073,
+          -22.433593,
           5.486400000000001
         ]
       },
@@ -88006,8 +88241,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -149.5240020751953,
-          -23.365400314331055,
+          -149.524002,
+          -23.3654,
           2.1336
         ]
       },
@@ -88132,16 +88367,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -145.65699768066406,
-          -16.054100036621094,
-          3.9624
+          -145.657934,
+          -16.054697,
+          4.572
         ]
       },
       "properties": {
         "title": "NTGF",
         "type": "small_airport",
         "description": "Fakarava Airport",
-        "elevation": 13,
+        "elevation": 15,
         "municipality": "",
         "fileSize": 992,
         "marker-symbol": "airport",
@@ -88174,8 +88409,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -146.07000732421875,
-          -14.436800003051758,
+          -146.068433,
+          -14.43536,
           4.2672
         ]
       },
@@ -88195,8 +88430,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -134.88999938964844,
-          -23.07990074157715,
+          -134.889999,
+          -23.079901,
           2.1336
         ]
       },
@@ -88300,8 +88535,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -146.61700439453125,
-          -15.248299598693848,
+          -146.617004,
+          -15.2483,
           2.7432000000000003
         ]
       },
@@ -88321,8 +88556,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.7169952392578,
-          -14.8681001663208,
+          -148.713997,
+          -14.872721,
           3.3528000000000002
         ]
       },
@@ -88384,8 +88619,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -146.2570037841797,
-          -14.428099632263184,
+          -146.257004,
+          -14.4281,
           3.3528000000000002
         ]
       },
@@ -88510,8 +88745,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -145.02499389648438,
-          -14.45580005645752,
+          -145.024994,
+          -14.4558,
           3.9624
         ]
       },
@@ -88573,8 +88808,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -139.011001587,
-          -9.76879024506,
+          -139.009715,
+          -9.765939,
           451.40880000000004
         ]
       },
@@ -88594,8 +88829,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.75100708007812,
-          -16.444400787353516,
+          -151.751007,
+          -16.444401,
           3.048
         ]
       },
@@ -88636,8 +88871,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -147.66099548339844,
-          -14.954299926757812,
+          -147.660995,
+          -14.9543,
           3.048
         ]
       },
@@ -88720,8 +88955,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -152.24400329589844,
-          -16.42650032043457,
+          -152.244003,
+          -16.4265,
           4.572
         ]
       },
@@ -89676,7 +89911,7 @@
         "type": "medium_airport",
         "description": "Oamaru Airport",
         "elevation": 99,
-        "municipality": "",
+        "municipality": "Oamaru",
         "fileSize": 1200,
         "marker-symbol": "airport",
         "marker-color": "#555555"
@@ -95226,7 +95461,7 @@
         "municipality": "Doha",
         "fileSize": 1288,
         "marker-symbol": "airport",
-        "marker-color": "#5e6eba"
+        "marker-color": "#555555"
       }
     },
     {
@@ -101765,14 +102000,13 @@
       },
       "properties": {
         "title": "RKTU",
-        "type": "large_airbase",
-        "description": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+        "type": "large_airport",
+        "description": "Cheongju International Airport",
         "elevation": 191,
         "municipality": "Cheongju",
         "fileSize": 1888,
         "marker-symbol": "airport",
-        "marker-color": "#5e6eba",
-        "isMilitary": true
+        "marker-color": "#5e6eba"
       }
     },
     {
@@ -105638,7 +105872,7 @@
       "properties": {
         "title": "SBBP",
         "type": "medium_airport",
-        "description": "Estadual Arthur Siqueira Airport",
+        "description": "Arthur Siqueira State Airport",
         "elevation": 2887,
         "municipality": "Bragança Paulista",
         "fileSize": 1152,
@@ -105706,7 +105940,7 @@
         "municipality": "Boa Vista",
         "fileSize": 1160,
         "marker-symbol": "airport",
-        "marker-color": "#5e6eba"
+        "marker-color": "#555555"
       }
     },
     {
@@ -106018,7 +106252,7 @@
         "type": "medium_airport",
         "description": "Hugo Cantergiani Regional Airport",
         "elevation": 2472,
-        "municipality": "Caxias Do Sul",
+        "municipality": "Caxias do Sul",
         "fileSize": 1152,
         "marker-symbol": "airport",
         "marker-color": "#555555"
@@ -106106,6 +106340,27 @@
         "fileSize": 1272,
         "marker-symbol": "airport",
         "marker-color": "#555555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.928049,
+          -22.203355,
+          458.11440000000005
+        ]
+      },
+      "properties": {
+        "title": "SBDO",
+        "type": "large_airport",
+        "description": "Dourados Airport",
+        "elevation": 1503,
+        "municipality": "Dourados",
+        "fileSize": 1280,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -106218,8 +106473,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -38.532222,
-          -3.775833,
+          -38.533197,
+          -3.776177,
           25.2984
         ]
       },
@@ -108258,6 +108513,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.6884,
+          -33.561798,
+          562.0512
+        ]
+      },
+      "properties": {
+        "title": "SCBQ",
+        "type": "small_airport",
+        "description": "El Bosque Airbase",
+        "elevation": 1844,
+        "municipality": "Santiago",
+        "fileSize": 992,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.933029,
+          -52.292588,
+          30.48
+        ]
+      },
+      "properties": {
+        "title": "SCBS",
+        "type": "closed",
+        "description": "Posesión Airport",
+        "elevation": 100,
+        "municipality": "Bahia Posesion",
+        "fileSize": 856,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -71.686323,
           -46.5831,
           326.136
@@ -108342,6 +108639,48 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -70.795303,
+          -27.0781,
+          54.864000000000004
+        ]
+      },
+      "properties": {
+        "title": "SCCL",
+        "type": "small_airport",
+        "description": "Caldera Airport",
+        "elevation": 180,
+        "municipality": "Caldera",
+        "fileSize": 1008,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.423889,
+          -38.158054,
+          649.8336
+        ]
+      },
+      "properties": {
+        "title": "SCCU",
+        "type": "closed",
+        "description": "Lolco Airport",
+        "elevation": 2132,
+        "municipality": "Lonquimay",
+        "fileSize": 864,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -72.106102,
           -45.5942,
           310.896
@@ -108384,8 +108723,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.78579711914062,
-          -33.393001556396484,
+          -70.470497,
+          -53.610699,
+          48.768
+        ]
+      },
+      "properties": {
+        "title": "SCDW",
+        "type": "small_airport",
+        "description": "Almirante Schroeders Airport",
+        "elevation": 160,
+        "municipality": "Isla Dawson",
+        "fileSize": 1024,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.794697,
+          -33.390252,
           473.964
         ]
       },
@@ -108398,6 +108758,27 @@
         "fileSize": 1488,
         "marker-symbol": "airport",
         "marker-color": "#5e6eba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.519465,
+          -32.798575,
+          3.6576000000000004
+        ]
+      },
+      "properties": {
+        "title": "SCER",
+        "type": "medium_airport",
+        "description": "Quintero Airport",
+        "elevation": 12,
+        "municipality": "Quintero",
+        "fileSize": 1152,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -109350,15 +109731,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -76.986801,
-          -0.462886,
+          -76.989893,
+          -0.457206,
           254.2032
         ]
       },
       "properties": {
         "title": "SECO",
         "type": "medium_airport",
-        "description": "Francisco De Orellana Airport",
+        "description": "Francisco de Orellana Airport",
         "elevation": 834,
         "municipality": "Coca",
         "fileSize": 1128,
@@ -112588,15 +112969,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -43.650398254399995,
-          -18.232000351,
+          -43.650398,
+          -18.232,
           1355.1408000000001
         ]
       },
       "properties": {
         "title": "SNDT",
         "type": "small_airport",
-        "description": "Diamantina Airport",
+        "description": "Juscelino Kubitschek Airport",
         "elevation": 4446,
         "municipality": "Diamantina",
         "fileSize": 976,
@@ -112609,16 +112990,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -44.870899200439,
-          -20.180700302124,
-          794.9184
+          -44.870977,
+          -20.180574,
+          799.4904
         ]
       },
       "properties": {
         "title": "SNDV",
         "type": "small_airport",
-        "description": "Brigadeiro Cabral Airport",
-        "elevation": 2608,
+        "description": "Brigadeiro Antônio Cabral Airport",
+        "elevation": 2623,
         "municipality": "Divinópolis",
         "fileSize": 984,
         "marker-symbol": "airfield",
@@ -112705,6 +113086,27 @@
         "elevation": 656,
         "municipality": "São Félix do Xingu",
         "fileSize": 984,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.939852,
+          -17.405837,
+          842.772
+        ]
+      },
+      "properties": {
+        "title": "SNFZ",
+        "type": "closed",
+        "description": "Fazenda Villa Terezinha Airport",
+        "elevation": 2765,
+        "municipality": "Bocaíuva",
+        "fileSize": 864,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
       }
@@ -113247,7 +113649,7 @@
       "properties": {
         "title": "SNTI",
         "type": "closed",
-        "description": "Óbidos Municipal Airport",
+        "description": "Óbidos Airport",
         "elevation": 328,
         "municipality": "Óbidos",
         "fileSize": 856,
@@ -117377,8 +117779,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.977251,
-          18.337091,
+          -64.973349,
+          18.337243,
           7.010400000000001
         ]
       },
@@ -121507,8 +121909,8 @@
         "elevation": 1365,
         "municipality": "Khanabad",
         "fileSize": 984,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777",
+        "marker-symbol": "airport",
+        "marker-color": "#555555",
         "isMilitary": true
       }
     },
@@ -121594,27 +121996,6 @@
         "fileSize": 864,
         "marker-symbol": "airport",
         "marker-color": "#555555"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          63.449299,
-          42.083099,
-          126.7968
-        ]
-      },
-      "properties": {
-        "title": "UZSU",
-        "type": "closed",
-        "description": "Uchkuduk Airport",
-        "elevation": 416,
-        "municipality": "Uchkuduk",
-        "fileSize": 856,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
       }
     },
     {
@@ -135401,6 +135782,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          119.07683,
+          -22.504291,
+          448.97040000000004
+        ]
+      },
+      "properties": {
+        "title": "YKDD",
+        "type": "closed",
+        "description": "Gudai Darri Mine Airport",
+        "elevation": 1473,
+        "municipality": "Gudai Darri Mine",
+        "fileSize": 872,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           143.93899536132812,
           -35.751399993896484,
           77.4192
@@ -140234,27 +140636,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          111.824598,
-          40.849658,
-          1083.8688
-        ]
-      },
-      "properties": {
-        "title": "ZBHH",
-        "type": "large_airport",
-        "description": "Hohhot Baita International Airport",
-        "elevation": 3556,
-        "municipality": "Hohhot",
-        "fileSize": 1888,
-        "marker-symbol": "airport",
-        "marker-color": "#5e6eba"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           119.407222,
           45.487222,
           0
@@ -140666,8 +141047,8 @@
         "elevation": 0,
         "municipality": "Hengyang",
         "fileSize": 1072,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
+        "marker-symbol": "airport",
+        "marker-color": "#555555"
       }
     },
     {
@@ -146432,8 +146813,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.9049988,
-          46.01649857,
+          -123.907712,
+          46.014705,
           3.6576000000000004
         ]
       },
@@ -150322,27 +150703,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.511002,
-          49.468102,
-          700.4304000000001
-        ]
-      },
-      "properties": {
-        "title": "CYDC",
-        "type": "closed",
-        "description": "Princeton Airport",
-        "elevation": 2298,
-        "municipality": "Town of Princeton",
-        "fileSize": 880,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -79.9282989502,
           44.6833000183,
           234.696
@@ -153628,71 +153988,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.15034,
-          51.0872,
-          8.2296
-        ]
-      },
-      "properties": {
-        "title": "EGDC",
-        "type": "large_airbase",
-        "description": "Royal Marines Base Chivenor",
-        "elevation": 27,
-        "municipality": "Chivenor",
-        "fileSize": 1216,
-        "marker-symbol": "airport",
-        "marker-color": "#555555",
-        "isMilitary": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.74741,
-          51.152199,
-          124.0536
-        ]
-      },
-      "properties": {
-        "title": "EGDM",
-        "type": "large_airbase",
-        "description": "MoD Boscombe Down",
-        "elevation": 407,
-        "municipality": "Salisbury, Wiltshire",
-        "fileSize": 1216,
-        "marker-symbol": "airport",
-        "marker-color": "#555555",
-        "isMilitary": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.75425,
-          51.2472,
-          138.9888
-        ]
-      },
-      "properties": {
-        "title": "EGDN",
-        "type": "medium_airport",
-        "description": "Netheravon Airfield",
-        "elevation": 456,
-        "municipality": "Salisbury, Wiltshire",
-        "fileSize": 1200,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -5.23083,
           50.001202,
           89.91600000000001
@@ -153729,113 +154024,6 @@
         "marker-symbol": "heliport",
         "marker-color": "#555555",
         "isMilitary": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.255710124969482,
-          50.08610153198242,
-          81.3816
-        ]
-      },
-      "properties": {
-        "title": "EGDR",
-        "type": "large_airbase",
-        "description": "RNAS Culdrose",
-        "elevation": 267,
-        "municipality": "Helston",
-        "fileSize": 1240,
-        "marker-symbol": "airport",
-        "marker-color": "#555555",
-        "isMilitary": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.938443,
-          50.964283,
-          46.0248
-        ]
-      },
-      "properties": {
-        "title": "EGDI",
-        "type": "large_airbase",
-        "description": "RNAS Merryfield",
-        "elevation": 151,
-        "municipality": "Ilminster, Somerset",
-        "fileSize": 1240,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777",
-        "isMilitary": true
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.556940078739999,
-          52.1152992249,
-          130.4544
-        ]
-      },
-      "properties": {
-        "title": "EGFA",
-        "type": "medium_airport",
-        "description": "Aberporth Airport",
-        "elevation": 428,
-        "municipality": "Aberporth",
-        "fileSize": 1184,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.12358,
-          52.811699,
-          9.144
-        ]
-      },
-      "properties": {
-        "title": "EGFD",
-        "type": "large_airport",
-        "description": "Llanbedr Airfield",
-        "elevation": 30,
-        "municipality": "Llanbedr",
-        "fileSize": 1288,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -4.31222,
-          51.713902,
-          4.572
-        ]
-      },
-      "properties": {
-        "title": "EGFP",
-        "type": "small_airport",
-        "description": "Pembrey West Wales Airport",
-        "elevation": 15,
-        "municipality": "Pembrey, Carmarthenshire",
-        "fileSize": 1008,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
       }
     },
     {
@@ -154276,27 +154464,6 @@
         "elevation": 399,
         "municipality": "Glenrothes",
         "fileSize": 1096,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.864586,
-          57.516836,
-          45.72
-        ]
-      },
-      "properties": {
-        "title": "EGPS",
-        "type": "private_airfield",
-        "description": "Longside Airfield",
-        "elevation": 150,
-        "municipality": "Peterhead",
-        "fileSize": 0,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
       }
@@ -158065,6 +158232,27 @@
         "fileSize": 1064,
         "marker-symbol": "airport",
         "marker-color": "#555555"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.542923,
+          38.685204,
+          125.8824
+        ]
+      },
+      "properties": {
+        "title": "IL16",
+        "type": "closed",
+        "description": "Klein-O'Neal Airport",
+        "elevation": 413,
+        "municipality": "Lawrenceville",
+        "fileSize": 856,
+        "marker-symbol": "airfield",
+        "marker-color": "#777777"
       }
     },
     {
@@ -177414,17 +177602,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.949167,
-          43.915798,
+          -0.96792,
+          43.912202,
           78.0288
         ]
       },
       "properties": {
         "title": "LFIL",
         "type": "medium_airport",
-        "description": "Rion Des Landes Airfield",
+        "description": "Rion des Landes Airfield",
         "elevation": 256,
-        "municipality": "",
+        "municipality": "Rion-des-Landes, Landes",
         "fileSize": 1056,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
@@ -183728,27 +183916,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -54.926601,
-          -22.2019,
-          458.11440000000005
-        ]
-      },
-      "properties": {
-        "title": "SBDO",
-        "type": "large_airport",
-        "description": "Dourados Airport",
-        "elevation": 1503,
-        "municipality": "Dourados",
-        "fileSize": 1280,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -42.092602,
           -22.812901,
           18.5928
@@ -184033,7 +184200,7 @@
       "properties": {
         "title": "SBTS",
         "type": "small_airport",
-        "description": "Tiriós Airport",
+        "description": "Óbidos/Tiriós Airport",
         "elevation": 1127,
         "municipality": "Aldeia Tiriós",
         "fileSize": 1016,
@@ -184088,111 +184255,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.6884,
-          -33.561798,
-          562.0512
-        ]
-      },
-      "properties": {
-        "title": "SCBQ",
-        "type": "small_airport",
-        "description": "El Bosque Airport",
-        "elevation": 1844,
-        "municipality": "Santiago",
-        "fileSize": 992,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -68.933029,
-          -52.292588,
-          30.48
-        ]
-      },
-      "properties": {
-        "title": "SCBS",
-        "type": "closed",
-        "description": "Posesión Airport",
-        "elevation": 100,
-        "municipality": "Bahia Posesion",
-        "fileSize": 856,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.795303,
-          -27.0781,
-          54.864000000000004
-        ]
-      },
-      "properties": {
-        "title": "SCCL",
-        "type": "small_airport",
-        "description": "Caldera Airport",
-        "elevation": 180,
-        "municipality": "Caldera",
-        "fileSize": 1008,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.423889,
-          -38.158054,
-          649.8336
-        ]
-      },
-      "properties": {
-        "title": "SCCU",
-        "type": "closed",
-        "description": "Lolco Airport",
-        "elevation": 2132,
-        "municipality": "Lonquimay",
-        "fileSize": 864,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -70.470497,
-          -53.610699,
-          48.768
-        ]
-      },
-      "properties": {
-        "title": "SCDW",
-        "type": "small_airport",
-        "description": "Almirante Schroeders Airport",
-        "elevation": 160,
-        "municipality": "Isla Dawson",
-        "fileSize": 1024,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -70.887802,
           -29.144899,
           1121.0544
@@ -184205,27 +184267,6 @@
         "elevation": 3678,
         "municipality": "Estacion Chañaral",
         "fileSize": 872,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.521698,
-          -32.790199,
-          3.6576000000000004
-        ]
-      },
-      "properties": {
-        "title": "SCER",
-        "type": "medium_airport",
-        "description": "Quintero Airport",
-        "elevation": 12,
-        "municipality": "Quintero",
-        "fileSize": 1152,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
       }
@@ -189973,8 +190014,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -42.394402,
-          -21.126101,
+          -42.394207,
+          -21.126093,
           270.0528
         ]
       },
@@ -190015,16 +190056,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -45.33509826660156,
-          -20.89229965209961,
-          969.8736
+          -45.335151,
+          -20.892309,
+          1000.3536
         ]
       },
       "properties": {
         "title": "SNCA",
         "type": "closed",
         "description": "Campo Belo Airport",
-        "elevation": 3182,
+        "elevation": 3282,
         "municipality": "Campo Belo",
         "fileSize": 864,
         "marker-symbol": "airfield",
@@ -190036,8 +190077,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -45.8046989440918,
-          -21.10610008239746,
+          -45.802795,
+          -21.105322,
           779.9832
         ]
       },
@@ -190046,7 +190087,7 @@
         "type": "closed",
         "description": "Campo do Meio Airport",
         "elevation": 2559,
-        "municipality": "Campo Do Meio",
+        "municipality": "Campo do Meio",
         "fileSize": 856,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
@@ -190057,16 +190098,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -47.200599670410156,
-          -1.2309999465942383,
-          53.0352
+          -47.200671,
+          -1.230539,
+          37.7952
         ]
       },
       "properties": {
         "title": "SNCI",
         "type": "small_airport",
         "description": "Cibrasa Airport",
-        "elevation": 174,
+        "elevation": 124,
         "municipality": "Capanema",
         "fileSize": 976,
         "marker-symbol": "airfield",
@@ -190132,8 +190173,8 @@
         "elevation": 1805,
         "municipality": "Campina Verde",
         "fileSize": 864,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
+        "marker-symbol": "airport",
+        "marker-color": "#555555"
       }
     },
     {
@@ -190162,8 +190203,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -42.916500091552734,
-          -20.40329933166504,
+          -42.9165,
+          -20.403299,
           572.1096
         ]
       },
@@ -190185,14 +190226,14 @@
         "coordinates": [
           -45.033695,
           -12.162858,
-          512.6736000000001
+          465.12480000000005
         ]
       },
       "properties": {
         "title": "SNDH",
         "type": "closed",
         "description": "Aba Airport",
-        "elevation": 1682,
+        "elevation": 1526,
         "municipality": "Barreiras",
         "fileSize": 864,
         "marker-symbol": "airfield",
@@ -190204,8 +190245,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -45.56944274902344,
-          -12.921111106872559,
+          -45.569558,
+          -12.922283,
           776.9352
         ]
       },
@@ -190384,27 +190425,6 @@
         "elevation": 1808,
         "municipality": "Frutal",
         "fileSize": 976,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -43.939852,
-          -17.405837,
-          842.772
-        ]
-      },
-      "properties": {
-        "title": "SNFZ",
-        "type": "closed",
-        "description": "Fazenda Villa Terezinha Airport",
-        "elevation": 2765,
-        "municipality": "Bocaíuva",
-        "fileSize": 864,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
       }
@@ -192388,16 +192408,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -55.365276,
-          -23.976944,
-          395.9352
+          -55.36412,
+          -23.977975,
+          431.90160000000003
         ]
       },
       "properties": {
         "title": "SNVY",
         "type": "closed",
-        "description": "Aeródromo de  Fazenda Ouro Verde",
-        "elevation": 1299,
+        "description": "Fazenda Ouro Verde Airport",
+        "elevation": 1417,
         "municipality": "Paranhos",
         "fileSize": 864,
         "marker-symbol": "airfield",
@@ -197222,16 +197242,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -45.338569,
-          -14.88405,
-          765.048
+          -45.339,
+          -14.884428,
+          762.9144
         ]
       },
       "properties": {
         "title": "SNCK",
         "type": "closed",
         "description": "Porto Cajueiro Airport",
-        "elevation": 2510,
+        "elevation": 2503,
         "municipality": "Januária",
         "fileSize": 864,
         "marker-symbol": "airfield",
@@ -199620,27 +199640,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -89.125214,
-          37.537841,
-          243.84
-        ]
-      },
-      "properties": {
-        "title": "IL16",
-        "type": "closed",
-        "description": "Houseman Airport",
-        "elevation": 800,
-        "municipality": "Cobden",
-        "fileSize": 856,
-        "marker-symbol": "airport",
-        "marker-color": "#555555"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -114.985278,
           44.773472,
           1427.988
@@ -199949,6 +199948,27 @@
         "fileSize": 1080,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.449299,
+          42.083099,
+          126.7968
+        ]
+      },
+      "properties": {
+        "title": "UZSU",
+        "type": "closed",
+        "description": "Uchkuduk Airport",
+        "elevation": 416,
+        "municipality": "Uchkuduk",
+        "fileSize": 856,
+        "marker-symbol": "airport",
+        "marker-color": "#555555"
       }
     },
     {
@@ -204714,27 +204734,6 @@
         "elevation": 144,
         "municipality": "Killiecrankie",
         "fileSize": 864,
-        "marker-symbol": "airfield",
-        "marker-color": "#777777"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          119.07683,
-          -22.504291,
-          448.97040000000004
-        ]
-      },
-      "properties": {
-        "title": "YKDD",
-        "type": "closed",
-        "description": "Koodaideri Mine Airport",
-        "elevation": 1473,
-        "municipality": "Koodaideri Mine",
-        "fileSize": 872,
         "marker-symbol": "airfield",
         "marker-color": "#777777"
       }

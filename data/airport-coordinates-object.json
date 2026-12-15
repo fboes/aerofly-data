@@ -2341,9 +2341,9 @@
   },
   {
     "code": "CYYF",
-    "name": "Penticton Airport",
-    "lat": 49.46310043334961,
-    "lon": -119.60199737548828
+    "name": "Penticton Regional Airport",
+    "lat": 49.4631,
+    "lon": -119.601997
   },
   {
     "code": "CYYG",
@@ -5054,8 +5054,8 @@
   {
     "code": "EGDR",
     "name": "RNAS Culdrose",
-    "lat": 50.08610153198242,
-    "lon": -5.255710124969482
+    "lat": 50.086102,
+    "lon": -5.25571
   },
   {
     "code": "EGDY",
@@ -5156,8 +5156,8 @@
   {
     "code": "EGFA",
     "name": "Aberporth Airport",
-    "lat": 52.1152992249,
-    "lon": -4.556940078739999
+    "lat": 52.115299,
+    "lon": -4.55694
   },
   {
     "code": "EGFD",
@@ -5660,8 +5660,8 @@
   {
     "code": "EGPW",
     "name": "Unst Airfield",
-    "lat": 60.7472,
-    "lon": -0.85385
+    "lat": 60.746716,
+    "lon": -0.853775
   },
   {
     "code": "EGQK",
@@ -6625,7 +6625,7 @@
   },
   {
     "code": "ENGM",
-    "name": "Oslo-Gardermoen International Airport",
+    "name": "Oslo Airport",
     "lat": 60.193901,
     "lon": 11.1004
   },
@@ -11527,9 +11527,9 @@
   },
   {
     "code": "IL16",
-    "name": "Houseman Airport",
-    "lat": 37.537841,
-    "lon": -89.125214
+    "name": "Klein-O'Neal Airport",
+    "lat": 38.685204,
+    "lon": -87.542923
   },
   {
     "code": "K0L9",
@@ -12200,8 +12200,8 @@
   {
     "code": "KAPF",
     "name": "Naples Municipal Airport",
-    "lat": 26.1525993347,
-    "lon": -81.7752990723
+    "lat": 26.152599,
+    "lon": -81.775299
   },
   {
     "code": "KAPG",
@@ -12668,8 +12668,8 @@
   {
     "code": "KBCB",
     "name": "Virginia Tech Montgomery Executive Airport",
-    "lat": 37.207599639899996,
-    "lon": -80.4077987671
+    "lat": 37.2076,
+    "lon": -80.407799
   },
   {
     "code": "KBCE",
@@ -14065,7 +14065,7 @@
   },
   {
     "code": "KCOS",
-    "name": "City of Colorado Springs Municipal Airport",
+    "name": "Colorado Springs Airport",
     "lat": 38.805801,
     "lon": -104.700996
   },
@@ -20684,8 +20684,8 @@
   {
     "code": "KOCW",
     "name": "Warren Field",
-    "lat": 35.570499420166,
-    "lon": -77.049797058105
+    "lat": 35.570499,
+    "lon": -77.049797
   },
   {
     "code": "KODO",
@@ -26041,9 +26041,9 @@
   },
   {
     "code": "LFIL",
-    "name": "Rion Des Landes Airfield",
-    "lat": 43.915798,
-    "lon": -0.949167
+    "name": "Rion des Landes Airfield",
+    "lat": 43.912202,
+    "lon": -0.96792
   },
   {
     "code": "LFJA",
@@ -28070,8 +28070,8 @@
   {
     "code": "LJMB",
     "name": "Maribor Edvard Rusjan Airport",
-    "lat": 46.4799,
-    "lon": 15.6861
+    "lat": 46.479861,
+    "lon": 15.686131
   },
   {
     "code": "LJMS",
@@ -28472,8 +28472,8 @@
   {
     "code": "LOGG",
     "name": "Punitz-Güssing Airfield",
-    "lat": 47.146654,
-    "lon": 16.317058
+    "lat": 47.147222,
+    "lon": 16.316667
   },
   {
     "code": "LOGI",
@@ -28586,8 +28586,8 @@
   {
     "code": "LOWI",
     "name": "Innsbruck Airport",
-    "lat": 47.260201,
-    "lon": 11.344
+    "lat": 47.260278,
+    "lon": 11.343889
   },
   {
     "code": "LOWK",
@@ -28628,14 +28628,14 @@
   {
     "code": "LOXN",
     "name": "Wiener Neustadt West Airport",
-    "lat": 47.836933,
-    "lon": 16.221838
+    "lat": 47.839722,
+    "lon": 16.220278
   },
   {
     "code": "LOXT",
     "name": "Brumowski  Air Base",
-    "lat": 48.319247,
-    "lon": 16.114016
+    "lat": 48.320278,
+    "lon": 16.113333
   },
   {
     "code": "LOXZ",
@@ -31142,8 +31142,8 @@
   {
     "code": "MYAT",
     "name": "Treasure Cay Airport",
-    "lat": 26.745300293,
-    "lon": -77.3912963867
+    "lat": 26.7453,
+    "lon": -77.391296
   },
   {
     "code": "MYAX",
@@ -31238,8 +31238,8 @@
   {
     "code": "MYLS",
     "name": "Stella Maris Airport",
-    "lat": 23.582317,
-    "lon": -75.268621
+    "lat": 23.58303,
+    "lon": -75.268873
   },
   {
     "code": "MYMM",
@@ -31442,14 +31442,14 @@
   {
     "code": "NTAR",
     "name": "Rurutu Airport",
-    "lat": -22.434099197387695,
-    "lon": -151.36099243164062
+    "lat": -22.433593,
+    "lon": -151.36073
   },
   {
     "code": "NTAT",
     "name": "Tubuai Airport",
-    "lat": -23.365400314331055,
-    "lon": -149.5240020751953
+    "lat": -23.3654,
+    "lon": -149.524002
   },
   {
     "code": "NTAV",
@@ -31484,8 +31484,8 @@
   {
     "code": "NTGF",
     "name": "Fakarava Airport",
-    "lat": -16.054100036621094,
-    "lon": -145.65699768066406
+    "lat": -16.054697,
+    "lon": -145.657934
   },
   {
     "code": "NTGH",
@@ -31496,14 +31496,14 @@
   {
     "code": "NTGI",
     "name": "Manihi Airport",
-    "lat": -14.436800003051758,
-    "lon": -146.07000732421875
+    "lat": -14.43536,
+    "lon": -146.068433
   },
   {
     "code": "NTGJ",
     "name": "Totegegie Airport",
-    "lat": -23.07990074157715,
-    "lon": -134.88999938964844
+    "lat": -23.079901,
+    "lon": -134.889999
   },
   {
     "code": "NTGK",
@@ -31538,14 +31538,14 @@
   {
     "code": "NTGU",
     "name": "Arutua Airport",
-    "lat": -15.248299598693848,
-    "lon": -146.61700439453125
+    "lat": -15.2483,
+    "lon": -146.617004
   },
   {
     "code": "NTGV",
     "name": "Mataiva Airport",
-    "lat": -14.8681001663208,
-    "lon": -148.7169952392578
+    "lat": -14.872721,
+    "lon": -148.713997
   },
   {
     "code": "NTGW",
@@ -31562,8 +31562,8 @@
   {
     "code": "NTHE",
     "name": "Ahe Airport",
-    "lat": -14.428099632263184,
-    "lon": -146.2570037841797
+    "lat": -14.4281,
+    "lon": -146.257004
   },
   {
     "code": "NTKA",
@@ -31598,8 +31598,8 @@
   {
     "code": "NTKR",
     "name": "Takaroa Airport",
-    "lat": -14.45580005645752,
-    "lon": -145.02499389648438
+    "lat": -14.4558,
+    "lon": -145.024994
   },
   {
     "code": "NTKT",
@@ -31616,20 +31616,20 @@
   {
     "code": "NTMN",
     "name": "Hiva Oa-Atuona Airport",
-    "lat": -9.76879024506,
-    "lon": -139.011001587
+    "lat": -9.765939,
+    "lon": -139.009715
   },
   {
     "code": "NTTB",
     "name": "Bora Bora Airport",
-    "lat": -16.444400787353516,
-    "lon": -151.75100708007812
+    "lat": -16.444401,
+    "lon": -151.751007
   },
   {
     "code": "NTTG",
     "name": "Rangiroa Airport",
-    "lat": -14.954299926757812,
-    "lon": -147.66099548339844
+    "lat": -14.9543,
+    "lon": -147.660995
   },
   {
     "code": "NTTH",
@@ -35791,7 +35791,7 @@
   },
   {
     "code": "RKTU",
-    "name": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
+    "name": "Cheongju International Airport",
     "lat": 36.71556,
     "lon": 127.500289
   },
@@ -37135,7 +37135,7 @@
   },
   {
     "code": "SBBP",
-    "name": "Estadual Arthur Siqueira Airport",
+    "name": "Arthur Siqueira State Airport",
     "lat": -22.978822,
     "lon": -46.537131
   },
@@ -37286,8 +37286,8 @@
   {
     "code": "SBDO",
     "name": "Dourados Airport",
-    "lat": -22.2019,
-    "lon": -54.926601
+    "lat": -22.203355,
+    "lon": -54.928049
   },
   {
     "code": "SBEG",
@@ -37334,8 +37334,8 @@
   {
     "code": "SBFZ",
     "name": "Pinto Martins International Airport",
-    "lat": -3.775833,
-    "lon": -38.532222
+    "lat": -3.776177,
+    "lon": -38.533197
   },
   {
     "code": "SBGL",
@@ -37879,7 +37879,7 @@
   },
   {
     "code": "SBTS",
-    "name": "Tiriós Airport",
+    "name": "Óbidos/Tiriós Airport",
     "lat": 2.224537,
     "lon": -55.944711
   },
@@ -38017,7 +38017,7 @@
   },
   {
     "code": "SCBQ",
-    "name": "El Bosque Airport",
+    "name": "El Bosque Airbase",
     "lat": -33.561798,
     "lon": -70.6884
   },
@@ -38090,14 +38090,14 @@
   {
     "code": "SCEL",
     "name": "Comodoro Arturo Merino Benítez International Airport",
-    "lat": -33.393001556396484,
-    "lon": -70.78579711914062
+    "lat": -33.390252,
+    "lon": -70.794697
   },
   {
     "code": "SCER",
     "name": "Quintero Airport",
-    "lat": -32.790199,
-    "lon": -71.521698
+    "lat": -32.798575,
+    "lon": -71.519465
   },
   {
     "code": "SCES",
@@ -39079,9 +39079,9 @@
   },
   {
     "code": "SECO",
-    "name": "Francisco De Orellana Airport",
-    "lat": -0.462886,
-    "lon": -76.986801
+    "name": "Francisco de Orellana Airport",
+    "lat": -0.457206,
+    "lon": -76.989893
   },
   {
     "code": "SECU",
@@ -41156,8 +41156,8 @@
   {
     "code": "SNBM",
     "name": "Cristiano Ferreira Varella Airport",
-    "lat": -21.126101,
-    "lon": -42.394402
+    "lat": -21.126093,
+    "lon": -42.394207
   },
   {
     "code": "SNBR",
@@ -41186,26 +41186,26 @@
   {
     "code": "SNCA",
     "name": "Campo Belo Airport",
-    "lat": -20.89229965209961,
-    "lon": -45.33509826660156
+    "lat": -20.892309,
+    "lon": -45.335151
   },
   {
     "code": "SNCE",
     "name": "Campo do Meio Airport",
-    "lat": -21.10610008239746,
-    "lon": -45.8046989440918
+    "lat": -21.105322,
+    "lon": -45.802795
   },
   {
     "code": "SNCI",
     "name": "Cibrasa Airport",
-    "lat": -1.2309999465942383,
-    "lon": -47.200599670410156
+    "lat": -1.230539,
+    "lon": -47.200671
   },
   {
     "code": "SNCK",
     "name": "Porto Cajueiro Airport",
-    "lat": -14.88405,
-    "lon": -45.338569
+    "lat": -14.884428,
+    "lon": -45.339
   },
   {
     "code": "SNCS",
@@ -41234,8 +41234,8 @@
   {
     "code": "SNCZ",
     "name": "Ponte Nova Airport",
-    "lat": -20.40329933166504,
-    "lon": -42.916500091552734
+    "lat": -20.403299,
+    "lon": -42.9165
   },
   {
     "code": "SND4",
@@ -41252,20 +41252,20 @@
   {
     "code": "SNDQ",
     "name": "Fazenda Soya Airport",
-    "lat": -12.921111106872559,
-    "lon": -45.56944274902344
+    "lat": -12.922283,
+    "lon": -45.569558
   },
   {
     "code": "SNDT",
-    "name": "Diamantina Airport",
-    "lat": -18.232000351,
-    "lon": -43.650398254399995
+    "name": "Juscelino Kubitschek Airport",
+    "lat": -18.232,
+    "lon": -43.650398
   },
   {
     "code": "SNDV",
-    "name": "Brigadeiro Cabral Airport",
-    "lat": -20.180700302124,
-    "lon": -44.870899200439
+    "name": "Brigadeiro Antônio Cabral Airport",
+    "lat": -20.180574,
+    "lon": -44.870977
   },
   {
     "code": "SNEA",
@@ -42031,7 +42031,7 @@
   },
   {
     "code": "SNTI",
-    "name": "Óbidos Municipal Airport",
+    "name": "Óbidos Airport",
     "lat": -1.867981,
     "lon": -55.514596
   },
@@ -42157,9 +42157,9 @@
   },
   {
     "code": "SNVY",
-    "name": "Aeródromo de  Fazenda Ouro Verde",
-    "lat": -23.976944,
-    "lon": -55.365276
+    "name": "Fazenda Ouro Verde Airport",
+    "lat": -23.977975,
+    "lon": -55.36412
   },
   {
     "code": "SNWS",
@@ -45326,8 +45326,8 @@
   {
     "code": "TIST",
     "name": "Cyril E. King Airport",
-    "lat": 18.337091,
-    "lon": -64.977251
+    "lat": 18.337243,
+    "lon": -64.973349
   },
   {
     "code": "TISX",
@@ -51907,7 +51907,7 @@
   },
   {
     "code": "YKDD",
-    "name": "Koodaideri Mine Airport",
+    "name": "Gudai Darri Mine Airport",
     "lat": -22.504291,
     "lon": 119.07683
   },
@@ -54655,9 +54655,9 @@
   },
   {
     "code": "ZBHH",
-    "name": "Hohhot Baita International Airport",
-    "lat": 40.849658,
-    "lon": 111.824598
+    "name": "Hohhot Shengle International Airport",
+    "lat": 40.479722,
+    "lon": 111.573056
   },
   {
     "code": "ZBHZ",
