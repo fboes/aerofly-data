@@ -2,6 +2,7 @@
 
 - ADAC
 - AIRC2fly
+- Air Asia X
 - Aluminum
 - Argentina
 - Australia 33
@@ -9,8 +10,10 @@
 - Black
 - Blue
 - Blue Angels
+- Blue Red
 - Blue Split
 - Blue Wave
+- Bordeaux
 - Brazilian Air Force
 - California One
 - Californian Beauty
@@ -26,28 +29,40 @@
 - D-KDMM
 - DHL
 - DRF
+- Dark Blue
+- Dark Green
 - Delta Airways
 - Desert Scheme
 - Digital Camo
 - Elegance
+- Ethnos 360 Aviation
+- Expedition Air
 - Finnland
 - Firefighter
 - Firehawk
+- Flypop
 - G-KJTD
 - German Army
+- Glenorchy
 - Gold
 - Golden Dragons
 - Gouverment of India
+- Gray
 - Greater Bay
 - Green
+- Green Airways
 - Grey
 - Highway Patrol
 - Horizon Celebration
 - Horizon Green
 - Hungarian Air Force
 - Hydro Quebec
+- Iberojet
 - Japan
 - Japan Oneworld
+- Khaki
+- LTU
+- Lion Air
 - Lionair
 - Lufthansa Regional
 - Luftwaffe
@@ -60,9 +75,12 @@
 - NAS Fallon
 - NASA
 - NAVY
+- National Airlines
 - New Mexico One
 - New Zealand
 - Norad
+- Ocean Blue
+- Orange
 - Pave Hawk
 - Peruvian Air Force
 - Philippines
@@ -74,27 +92,36 @@
 - Red Devils
 - Rocket Yellow
 - Royalair
+- RwandAir
 - Salmon People
 - Sata
+- Scandinavian
 - Shanghai
 - Sheriff
 - Silver
+- Silver Blue
 - Silver Wave
 - Sky
+- SkyTeam
 - Slovakia
 - Slovenska Republika
 - Small Planet
 - Spanish Air Force
 - Splinter Scheme
+- SriLankan Airlines
 - Standard
+- Star Alliance
 - Stars
 - Stars and Stripes
+- Steelgray
 - Strike Eagle
 - Sweden
 - Swiss Air Force
+- T'Way Air
 - TNT Cargo
 - TUI
 - Taiwan
+- Thomas Cook
 - Tibet
 - Tui
 - UAE Air Force
@@ -102,6 +129,8 @@
 - Vietnam
 - Viva
 - White
+- White Bear
+- XL
 - YIPPEE
 - Yellow
 - Yellow Black

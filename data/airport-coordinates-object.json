@@ -210,6 +210,12 @@
     "lon": 144.299412
   },
   {
+    "code": "AYMN",
+    "name": "Mendi Airport",
+    "lat": -6.14774,
+    "lon": 143.656998
+  },
+  {
     "code": "AYMO",
     "name": "Momote Airport",
     "lat": -2.06189,
@@ -3246,6 +3252,12 @@
     "lon": 5.207547
   },
   {
+    "code": "DNSU",
+    "name": "Warri Airport",
+    "lat": 5.59821,
+    "lon": 5.8187
+  },
+  {
     "code": "DNYO",
     "name": "Yola Airport",
     "lat": 9.257550239562988,
@@ -4372,12 +4384,6 @@
     "name": "Falkenberg-Lönnewitz Airfield",
     "lat": 51.547779,
     "lon": 13.228056
-  },
-  {
-    "code": "EDUS",
-    "name": "Finsterwalde-Schacksdorf Airfield",
-    "lat": 51.60743,
-    "lon": 13.737702
   },
   {
     "code": "EDUW",
@@ -7920,6 +7926,12 @@
     "lon": 27.908899307250977
   },
   {
+    "code": "FAGA",
+    "name": "Big Water Airport",
+    "lat": -30.562111,
+    "lon": 25.529343
+  },
+  {
     "code": "FAGC",
     "name": "Grand Central Airport",
     "lat": -25.986299514799995,
@@ -8848,6 +8860,12 @@
     "name": "Ouani Airport",
     "lat": -12.131047,
     "lon": 44.430044
+  },
+  {
+    "code": "FMCZ",
+    "name": "Dzaoudzi Pamandzi International Airport",
+    "lat": -12.809319,
+    "lon": 45.281815
   },
   {
     "code": "FMEE",
@@ -10674,6 +10692,12 @@
     "lon": 43.1595
   },
   {
+    "code": "HDCH",
+    "name": "Chabelley Airport",
+    "lat": 11.5168,
+    "lon": 43.061401
+  },
+  {
     "code": "HDDK",
     "name": "Dikhil Airport",
     "lat": 11.097958,
@@ -11052,6 +11076,12 @@
     "lon": 22.080900192260742
   },
   {
+    "code": "HLGD",
+    "name": "Sirt International Airport / Ghardabiya Airbase",
+    "lat": 31.058578,
+    "lon": 16.597095
+  },
+  {
     "code": "HLGL",
     "name": "Warehouse 59e Airport",
     "lat": 28.638500213623047,
@@ -11140,12 +11170,6 @@
     "name": "Sarir (C-4) Airport",
     "lat": 27.662399291992188,
     "lon": 22.50860023498535
-  },
-  {
-    "code": "HLSD",
-    "name": "Former Sidra Airport",
-    "lat": 30.632622,
-    "lon": 18.322921
   },
   {
     "code": "HLTD",
@@ -11304,12 +11328,6 @@
     "lon": 32.5532
   },
   {
-    "code": "HSSM",
-    "name": "Malakal International Airport",
-    "lat": 9.558739,
-    "lon": 31.651937
-  },
-  {
     "code": "HSSW",
     "name": "Wadi Halfa Airport",
     "lat": 21.802698,
@@ -11386,12 +11404,6 @@
     "name": "Mafia Airport",
     "lat": -7.917478,
     "lon": 39.668502
-  },
-  {
-    "code": "HTMB",
-    "name": "Mbeya Airport",
-    "lat": -8.919444,
-    "lon": 33.463889
   },
   {
     "code": "HTMT",
@@ -12682,6 +12694,12 @@
     "name": "Boca Raton Airport",
     "lat": 26.3785,
     "lon": -80.107697
+  },
+  {
+    "code": "KBDE",
+    "name": "Baudette International Airport",
+    "lat": 48.728401,
+    "lon": -94.612198
   },
   {
     "code": "KBDG",
@@ -20874,6 +20892,12 @@
     "lon": -119.517997742
   },
   {
+    "code": "KOMN",
+    "name": "Ormond Beach Municipal Airport",
+    "lat": 29.300600051879883,
+    "lon": -81.11360168457031
+  },
+  {
     "code": "KONA",
     "name": "Winona Municipal Airport Max Conrad Field",
     "lat": 44.077202,
@@ -25092,6 +25116,12 @@
     "lon": 15.353565
   },
   {
+    "code": "LE84",
+    "name": "Jayena Airfield",
+    "lat": 36.930698,
+    "lon": -3.83538
+  },
+  {
     "code": "LEAB",
     "name": "Albacete Airport / Los Llanos Air Base",
     "lat": 38.948502,
@@ -28678,12 +28708,6 @@
     "name": "Horta Airport",
     "lat": 38.519901275634766,
     "lon": -28.715900421142578
-  },
-  {
-    "code": "LPLA",
-    "name": "Lajes Airport",
-    "lat": 38.761799,
-    "lon": -27.090799
   },
   {
     "code": "LPMA",
@@ -32478,6 +32502,12 @@
     "lon": 41.13819885253906
   },
   {
+    "code": "OERS",
+    "name": "Red Sea International Airport",
+    "lat": 25.627975,
+    "lon": 37.088914
+  },
+  {
     "code": "OERT",
     "name": "Ras Tanura Airport",
     "lat": 26.723101,
@@ -33636,12 +33666,6 @@
     "lon": 43.125099
   },
   {
-    "code": "ORSJ",
-    "name": "Jalal Talabani International Airport",
-    "lat": 35.560487,
-    "lon": 45.315137
-  },
-  {
     "code": "ORTF",
     "name": "Tall Afar Army Air Field",
     "lat": 36.2831,
@@ -33970,6 +33994,12 @@
     "name": "Eagle Airport",
     "lat": 64.778003,
     "lon": -141.150455
+  },
+  {
+    "code": "PAEH",
+    "name": "Cape Newenham LRRS Airport",
+    "lat": 58.646400451699996,
+    "lon": -162.06300354
   },
   {
     "code": "PAEI",
@@ -35761,7 +35791,7 @@
   },
   {
     "code": "RKTU",
-    "name": "Cheongju International Airport",
+    "name": "Cheongju International Airport/Cheongju Air Base (K-59/G-513)",
     "lat": 36.71556,
     "lon": 127.500289
   },
@@ -35920,12 +35950,6 @@
     "name": "Ninoy Aquino International Airport",
     "lat": 14.5086,
     "lon": 121.019997
-  },
-  {
-    "code": "RPLP",
-    "name": "Legazpi City International Airport",
-    "lat": 13.1575,
-    "lon": 123.735
   },
   {
     "code": "RPLS",
@@ -37692,6 +37716,12 @@
     "lon": -63.902338
   },
   {
+    "code": "SBQH",
+    "name": "CMTE Juliano Rambo Airstrip",
+    "lat": -10.699027,
+    "lon": -51.614688
+  },
+  {
     "code": "SBQV",
     "name": "Pedro Otacílio Figueiredo Airport",
     "lat": -14.862567,
@@ -38856,6 +38886,12 @@
     "lon": -51.178021
   },
   {
+    "code": "SDQH",
+    "name": "Fazenda Santa Clara Airport",
+    "lat": -10.653375,
+    "lon": -58.602591
+  },
+  {
     "code": "SDQQ",
     "name": "Companhia Agrícola de Quatá Airport",
     "lat": -22.285609,
@@ -38914,6 +38950,12 @@
     "name": "Tupã Airport",
     "lat": -21.889052,
     "lon": -50.505052
+  },
+  {
+    "code": "SDTY",
+    "name": "Usina São Martinho Airport",
+    "lat": -21.3398,
+    "lon": -48.114899
   },
   {
     "code": "SDUD",
@@ -39718,12 +39760,6 @@
     "name": "Condomínio Aeronáutico Aeroagro Airport",
     "lat": -12.594051,
     "lon": -55.697996
-  },
-  {
-    "code": "SJ9P",
-    "name": "Ximarí Airport",
-    "lat": -8.876667,
-    "lon": -57.415278
   },
   {
     "code": "SJ9Y",
@@ -40680,6 +40716,12 @@
     "lon": -71.857179
   },
   {
+    "code": "SKSI",
+    "name": "Santiago I Airport",
+    "lat": 4.73214,
+    "lon": -72.323196
+  },
+  {
     "code": "SKSJ",
     "name": "Jorge E. Gonzalez Torres Airport",
     "lat": 2.57969,
@@ -41058,6 +41100,12 @@
     "lon": -37.088333
   },
   {
+    "code": "SNAG",
+    "name": "Araguari Airport",
+    "lat": -18.668301,
+    "lon": -48.190498
+  },
+  {
     "code": "SNAP",
     "name": "Janaúba Airport",
     "lat": -15.731948,
@@ -41108,8 +41156,8 @@
   {
     "code": "SNBM",
     "name": "Cristiano Ferreira Varella Airport",
-    "lat": -21.126093,
-    "lon": -42.394207
+    "lat": -21.126101,
+    "lon": -42.394402
   },
   {
     "code": "SNBR",
@@ -42010,12 +42058,6 @@
     "name": "Buritirama Airport",
     "lat": -10.724200248718262,
     "lon": -43.654701232910156
-  },
-  {
-    "code": "SNTR",
-    "name": "Piritiba Airport",
-    "lat": -11.7381000519,
-    "lon": -40.569499969499994
   },
   {
     "code": "SNTS",
@@ -43980,6 +44022,12 @@
     "lon": -72.271027
   },
   {
+    "code": "SVLO",
+    "name": "La Orchila Airport",
+    "lat": 11.80823,
+    "lon": -66.180768
+  },
+  {
     "code": "SVLP",
     "name": "Luepa Airport",
     "lat": 5.791642,
@@ -44100,12 +44148,6 @@
     "lon": -72.202778
   },
   {
-    "code": "SVPP",
-    "name": "Puerto Paez Airport",
-    "lat": 6.220095,
-    "lon": -67.447508
-  },
-  {
     "code": "SVPR",
     "name": "General Manuel Carlos Piar International Airport",
     "lat": 8.28853,
@@ -44160,6 +44202,12 @@
     "lon": -61.145234
   },
   {
+    "code": "SVSM",
+    "name": "Santa Bárbara de Monagas Airport",
+    "lat": 9.702262,
+    "lon": -63.625424
+  },
+  {
     "code": "SVSO",
     "name": "Mayor Buenaventura Vivas International Airport",
     "lat": 7.56538,
@@ -44206,12 +44254,6 @@
     "name": "Tumeremo Airport",
     "lat": 7.24938,
     "lon": -61.52893
-  },
-  {
-    "code": "SVTO",
-    "name": "Tocomita Airport",
-    "lat": 7.75776,
-    "lon": -63.082298
   },
   {
     "code": "SVUP",
@@ -44314,6 +44356,12 @@
     "name": "Carauari Airport",
     "lat": -4.871473,
     "lon": -66.897552
+  },
+  {
+    "code": "SWCB",
+    "name": "Campos Belos Airport",
+    "lat": -13.006213,
+    "lon": -46.711208
   },
   {
     "code": "SWCQ",
@@ -44880,6 +44928,12 @@
     "lon": -63.857494
   },
   {
+    "code": "SWRP",
+    "name": "Teles Pires Lodge Airport",
+    "lat": -8.863569,
+    "lon": -57.420427
+  },
+  {
     "code": "SWRT",
     "name": "Fazenda Santa Rita Airport",
     "lat": -17.3477783203125,
@@ -45018,10 +45072,10 @@
     "lon": -55.933033
   },
   {
-    "code": "SWUZ",
-    "name": "Brigadeiro Araripe Macedo Airport",
-    "lat": -16.26174,
-    "lon": -47.968717
+    "code": "SWUH",
+    "name": "Fazenda Primavera Airport",
+    "lat": -16.246111,
+    "lon": -57.621388
   },
   {
     "code": "SWVB",
@@ -45070,6 +45124,12 @@
     "name": "Fazenda Marca Salto Airstrip",
     "lat": -21.9827,
     "lon": -53.904
+  },
+  {
+    "code": "SWWI",
+    "name": "Fazenda Fortaleza Airport",
+    "lat": -15.678333,
+    "lon": -53.5825
   },
   {
     "code": "SWWL",
@@ -45660,12 +45720,6 @@
     "lon": 72.793297
   },
   {
-    "code": "UCFR",
-    "name": "Razzakov Airport",
-    "lat": 39.824737,
-    "lon": 69.56882
-  },
-  {
     "code": "UDLS",
     "name": "Stepanavan Airport",
     "lat": 41.048500061,
@@ -45928,12 +45982,6 @@
     "name": "Sievierodonetsk Airport",
     "lat": 48.900926,
     "lon": 38.54279
-  },
-  {
-    "code": "UKCW",
-    "name": "Luhansk International Airport",
-    "lat": 48.41903,
-    "lon": 39.374342
   },
   {
     "code": "UKDD",
@@ -46740,10 +46788,22 @@
     "lon": 50.164299
   },
   {
+    "code": "UZFF",
+    "name": "Fergana International Airport",
+    "lat": 40.358799,
+    "lon": 71.745003
+  },
+  {
     "code": "UZNM",
     "name": "Muynak Airport",
     "lat": 43.753636,
     "lon": 59.029884
+  },
+  {
+    "code": "UZNU",
+    "name": "Urgench International Airport",
+    "lat": 41.58274,
+    "lon": 60.64338
   },
   {
     "code": "UZSL",
@@ -46762,6 +46822,18 @@
     "name": "Sariasiya Airport",
     "lat": 38.408006,
     "lon": 67.94502
+  },
+  {
+    "code": "UZSS",
+    "name": "Samarkand International Airport",
+    "lat": 39.701842,
+    "lon": 66.981467
+  },
+  {
+    "code": "UZST",
+    "name": "Termez Airport",
+    "lat": 37.287261,
+    "lon": 67.311869
   },
   {
     "code": "UZSU",
@@ -46804,12 +46876,6 @@
     "name": "Chhatrapati Shivaji Maharaj International Airport",
     "lat": 19.088699,
     "lon": 72.867897
-  },
-  {
-    "code": "VABJ",
-    "name": "Bhuj Airport",
-    "lat": 23.2877998352,
-    "lon": 69.6701965332
   },
   {
     "code": "VABO",
@@ -47028,12 +47094,6 @@
     "lon": 81.124163
   },
   {
-    "code": "VDBG",
-    "name": "Battambang Airport",
-    "lat": 13.0956,
-    "lon": 103.223999
-  },
-  {
     "code": "VDKH",
     "name": "Kampong Chhnang Airport",
     "lat": 12.255032,
@@ -47056,6 +47116,12 @@
     "name": "Phnom Penh International Airport",
     "lat": 11.547155,
     "lon": 104.844699
+  },
+  {
+    "code": "VDRK",
+    "name": "Ratanakiri Airport",
+    "lat": 13.729999542236328,
+    "lon": 106.98699951171875
   },
   {
     "code": "VDSV",
@@ -47506,12 +47572,6 @@
     "name": "Gwalior Airport",
     "lat": 26.29330062866211,
     "lon": 78.22779846191406
-  },
-  {
-    "code": "VIHR",
-    "name": "Maharaja Agrasen International Airport",
-    "lat": 29.186065,
-    "lon": 75.74142
   },
   {
     "code": "VIHX",
@@ -48252,6 +48312,12 @@
     "lon": 99.882896
   },
   {
+    "code": "VTPB",
+    "name": "Phetchabun Airport",
+    "lat": 16.6760005951,
+    "lon": 101.194999695
+  },
+  {
     "code": "VTPH",
     "name": "Hua Hin Airport",
     "lat": 12.6361999512,
@@ -48726,12 +48792,6 @@
     "lon": 97.752197265625
   },
   {
-    "code": "VYLY",
-    "name": "Lanywa Airport",
-    "lat": 20.940399169921875,
-    "lon": 94.82260131835938
-  },
-  {
     "code": "VYMD",
     "name": "Mandalay International Airport",
     "lat": 21.702199935913086,
@@ -48892,6 +48952,12 @@
     "name": "Banyuwangi Airport",
     "lat": -8.31015,
     "lon": 114.3401
+  },
+  {
+    "code": "WAEE",
+    "name": "Sultan Babullah Airport",
+    "lat": 0.831012,
+    "lon": 127.381611
   },
   {
     "code": "WAEW",
@@ -49392,12 +49458,6 @@
     "lon": 104.119003
   },
   {
-    "code": "WIDM",
-    "name": "Matak Airport",
-    "lat": 3.34812,
-    "lon": 106.258003
-  },
-  {
     "code": "WIDN",
     "name": "Raja Haji Fisabilillah International Airport",
     "lat": 0.92397,
@@ -49444,6 +49504,12 @@
     "name": "Muhammad Taufiq Kiemas Airport",
     "lat": -5.211562,
     "lon": 103.936501
+  },
+  {
+    "code": "WIMA",
+    "name": "Malikus Saleh Airport",
+    "lat": 5.22668,
+    "lon": 96.950302
   },
   {
     "code": "WIMB",
@@ -50502,12 +50568,6 @@
     "lon": 134.722166
   },
   {
-    "code": "YCBR",
-    "name": "Collarenebri Airport",
-    "lat": -29.523239,
-    "lon": 148.578243
-  },
-  {
     "code": "YCCA",
     "name": "Chinchilla Airport",
     "lat": -26.771947,
@@ -50782,12 +50842,6 @@
     "name": "Casterton Airport",
     "lat": -37.613335,
     "lon": 141.361664
-  },
-  {
-    "code": "YCUE",
-    "name": "Cue Airport",
-    "lat": -27.450663,
-    "lon": 117.917703
   },
   {
     "code": "YCUN",
@@ -51774,6 +51828,12 @@
     "lon": 120.577003
   },
   {
+    "code": "YJUR",
+    "name": "Jurien Bay Airport",
+    "lat": -30.302699,
+    "lon": 115.055551
+  },
+  {
     "code": "YJVM",
     "name": "Jervois Mine Airport",
     "lat": -22.63330078125,
@@ -51862,12 +51922,6 @@
     "name": "Kondoolka Airport",
     "lat": -32.02389907836914,
     "lon": 134.86099243164062
-  },
-  {
-    "code": "YKDM",
-    "name": "Kidman Springs Airport",
-    "lat": -16.11669921875,
-    "lon": 130.9530029296875
   },
   {
     "code": "YKDN",
@@ -51982,12 +52036,6 @@
     "name": "Kingscote Airport",
     "lat": -35.71390151977539,
     "lon": 137.52099609375
-  },
-  {
-    "code": "YKTH",
-    "name": "Keith Airport",
-    "lat": -36.115135,
-    "lon": 140.252237
   },
   {
     "code": "YKUB",
@@ -52132,12 +52180,6 @@
     "name": "Louth Airport",
     "lat": -30.531414,
     "lon": 145.128413
-  },
-  {
-    "code": "YLOR",
-    "name": "Lorraine Airport",
-    "lat": -18.99329948425293,
-    "lon": 139.90699768066406
   },
   {
     "code": "YLOX",
@@ -52650,6 +52692,12 @@
     "lon": 144.753006
   },
   {
+    "code": "YMRA",
+    "name": "Maralinga Airport",
+    "lat": -30.163299560546875,
+    "lon": 131.625
+  },
+  {
     "code": "YMRB",
     "name": "Moranbah Airport",
     "lat": -22.057800293,
@@ -52834,12 +52882,6 @@
     "name": "Nanango Airport",
     "lat": -26.689222,
     "lon": 151.988425
-  },
-  {
-    "code": "YNAP",
-    "name": "Nappa Merrie Airport",
-    "lat": -27.549201,
-    "lon": 141.158416
   },
   {
     "code": "YNAR",
@@ -53970,12 +54012,6 @@
     "lon": 115.014256
   },
   {
-    "code": "YTHY",
-    "name": "Thylungra Airport",
-    "lat": -26.093047,
-    "lon": 143.45136
-  },
-  {
     "code": "YTIB",
     "name": "Tibooburra Airport",
     "lat": -29.451099,
@@ -54010,12 +54046,6 @@
     "name": "Tarlton Downs Airport",
     "lat": -22.63330078125,
     "lon": 136.8000030517578
-  },
-  {
-    "code": "YTMB",
-    "name": "Tambo Airport",
-    "lat": -24.838854,
-    "lon": 146.293355
   },
   {
     "code": "YTMO",
@@ -54442,12 +54472,6 @@
     "name": "Wudinna Airport",
     "lat": -33.043301,
     "lon": 135.447006
-  },
-  {
-    "code": "YWWA",
-    "name": "Wee Waa Airport",
-    "lat": -30.25830078125,
-    "lon": 149.4080047607422
   },
   {
     "code": "YWWG",

@@ -40,6 +40,7 @@
     }
   },
   "dependencies": {
+    "@fboes/aerofly-aircraft-parser": "^1.1.0",
     "@fboes/geojson": "^1.0.0",
     "csv-parse": "^7.0.2"
   },

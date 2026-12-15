@@ -4,16 +4,16 @@
 
 import * as fs from "node:fs/promises";
 import * as path from "node:path";
+import { getAeroflyAircraftListing } from "@fboes/aerofly-aircraft-parser";
 import {
-  getAeroflyAircraft,
   getSelectLiveryOptgroupOptions,
   getSelectOptgroupOptions,
   getSelectOptions,
-  MISSING_LIVERIES,
+  findLiveriesMissingIcaoCode,
 } from "./src/aircraft-functions.js";
 
 const inputDirectory = process.argv[2] ?? ".";
-const aeroflyAircraft = getAeroflyAircraft(inputDirectory);
+const aeroflyAircraft = getAeroflyAircraftListing(inputDirectory);
 
 /**
  * @type {Promise<void>[]}
@@ -44,7 +44,7 @@ const outputMissingLiveries = path.join(outputDirectory, "aircraft-liveries-miss
  * @type {string[]}
  */
 const missingLiveries = [];
-MISSING_LIVERIES.forEach((m) => {
+findLiveriesMissingIcaoCode(aeroflyAircraft).forEach((m) => {
   missingLiveries.push(`- ${m}`);
 });
 const outputMissingLiveriesContent =

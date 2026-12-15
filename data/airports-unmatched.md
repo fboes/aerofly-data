@@ -17,6 +17,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `0SZ7`
 1. `0SZ8`
 1. `0SZ9`
+1. `13SB`
 1. `15SB`
 1. `1E2D`
 1. `1LS9`
@@ -46,7 +47,6 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `3EZ3`
 1. `3S4Z`
 1. `3SB0`
-1. `3SB4`
 1. `42SB`
 1. `43SZ`
 1. `45SZ`
@@ -76,6 +76,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `6S5B`
 1. `71EX`
 1. `74SB`
+1. `74YB`
 1. `75ED`
 1. `75SZ`
 1. `75YB`
@@ -133,6 +134,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `E8X7`
 1. `E94D`
 1. `E9G5`
+1. `E9T3`
 1. `EC00`
 1. `EC02`
 1. `EC16`
@@ -184,6 +186,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `FWBM`
 1. `GE96`
 1. `GUXD`
+1. `HL11`
 1. `HU22`
 1. `IAAI`
 1. `IAPY`
@@ -279,6 +282,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `LSYW`
 1. `LSYY`
 1. `LZZZ`
+1. `OESD`
 1. `OI30`
 1. `OM57`
 1. `PAAV`
@@ -376,14 +380,14 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `SZ57`
 1. `SZ84`
 1. `SZ91`
-1. `UC0D`
+1. `UBKH`
 1. `UCFW`
-1. `VD00`
 1. `VN03`
 1. `VN29`
 1. `VOBK`
 1. `VOLT`
 1. `W0A9`
+1. `WAUR`
 1. `WP46`
 1. `XMGI`
 1. `XPPC`
@@ -396,6 +400,7 @@ The following Aerofly FS4 Airports were not matched to any known airport. You ma
 1. `Y58B`
 1. `Y5B9`
 1. `YB07`
+1. `YCYR`
 1. `YEPA`
 1. `YEPB`
 1. `YEPC`
