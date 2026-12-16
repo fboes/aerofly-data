@@ -1,330 +1,5 @@
 [
   {
-    "aeroflyCode": "a330_300",
-    "name": "A330-300",
-    "nameFull": "A330-300",
-    "icaoCode": "A333",
-    "tags": [
-      "airplane",
-      "airliner",
-      "widebody",
-      "jet",
-      "flaps",
-      "retractable_gear",
-      "thrust_reverse",
-      "autopilot",
-      "autothrottle",
-      "winglets",
-      "pushback"
-    ],
-    "approachAirspeedKts": 150,
-    "cruiseAltitudeFt": 37000,
-    "cruiseSpeedKts": 488,
-    "maximumRangeNm": 8801,
-    "maximumLoadRangeNm": 4400,
-    "maximumFuelRangeNm": 8800,
-    "maximumFerryRangeNm": 8900,
-    "maximumFuelMassKg": 109185,
-    "maximumPayloadKg": 50000,
-    "maximumTakeoffMassKg": 242000,
-    "operatingEmptyMassKg": 125000,
-    "maximumPersonsOnBoard": 300,
-    "liveries": [
-      {
-        "aeroflyCode": "default",
-        "name": "Qatar",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "QTR"
-      },
-      {
-        "aeroflyCode": "aer_lingus",
-        "name": "Aer Lingus",
-        "requirements": ["engine_ge", "option_density_high"],
-        "icaoCode": "EIN"
-      },
-      {
-        "aeroflyCode": "air_asia",
-        "name": "Air Asia",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "AXM"
-      },
-      {
-        "aeroflyCode": "air_asia_x",
-        "name": "Air Asia X",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "air_canada",
-        "name": "Air Canada",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "ACA"
-      },
-      {
-        "aeroflyCode": "air_caraibes",
-        "name": "Air Caraibes",
-        "requirements": ["engine_pw", "option_density_high"],
-        "icaoCode": "FWI"
-      },
-      {
-        "aeroflyCode": "air_china",
-        "name": "Air China",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "CCA"
-      },
-      {
-        "aeroflyCode": "air_transat",
-        "name": "Air Transat",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "TSC"
-      },
-      {
-        "aeroflyCode": "asiana",
-        "name": "Asiana",
-        "requirements": ["engine_pw", "option_density_high"],
-        "icaoCode": "AAR"
-      },
-      {
-        "aeroflyCode": "batik",
-        "name": "Batik",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "BTK"
-      },
-      {
-        "aeroflyCode": "brussels",
-        "name": "Brussels",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "BEL"
-      },
-      {
-        "aeroflyCode": "cathay_pacific",
-        "name": "Cathay Pacific",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "CPA"
-      },
-      {
-        "aeroflyCode": "cebu_pacific",
-        "name": "Cebu Pacific",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "CEB"
-      },
-      {
-        "aeroflyCode": "china_southern",
-        "name": "China Southern",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "CSN"
-      },
-      {
-        "aeroflyCode": "delta",
-        "name": "Delta",
-        "requirements": ["engine_pw", "option_density_high"],
-        "icaoCode": "DAL"
-      },
-      {
-        "aeroflyCode": "discover",
-        "name": "Discover",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "OCN"
-      },
-      {
-        "aeroflyCode": "egyptair",
-        "name": "Egyptair",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "MSR"
-      },
-      {
-        "aeroflyCode": "eva_air",
-        "name": "Eva Air",
-        "requirements": ["engine_ge", "option_density_high"],
-        "icaoCode": "EVA"
-      },
-      {
-        "aeroflyCode": "fiji",
-        "name": "Fiji",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "FJI"
-      },
-      {
-        "aeroflyCode": "finnair",
-        "name": "Finnair",
-        "requirements": ["engine_ge", "option_density_low"],
-        "icaoCode": "FIN"
-      },
-      {
-        "aeroflyCode": "flypop",
-        "name": "Flypop",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "frenchbee",
-        "name": "Frenchbee",
-        "requirements": ["engine_pw", "option_density_high"],
-        "icaoCode": "FBU"
-      },
-      {
-        "aeroflyCode": "garuda_indonesia",
-        "name": "Garuda Indonesia",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "GIA"
-      },
-      {
-        "aeroflyCode": "hainan",
-        "name": "Hainan",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "CHH"
-      },
-      {
-        "aeroflyCode": "iberia",
-        "name": "Iberia",
-        "requirements": ["engine_ge", "option_density_low"],
-        "icaoCode": "IBE"
-      },
-      {
-        "aeroflyCode": "iberojet",
-        "name": "Iberojet",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "klm",
-        "name": "KLM",
-        "requirements": ["engine_ge", "option_density_low"],
-        "icaoCode": "KLM"
-      },
-      {
-        "aeroflyCode": "korean",
-        "name": "Korean Air",
-        "requirements": ["engine_pw", "option_density_high"],
-        "icaoCode": "KAL"
-      },
-      {
-        "aeroflyCode": "lion",
-        "name": "Lion Air",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "ltu",
-        "name": "LTU",
-        "requirements": ["engine_pw", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "lufthansa",
-        "name": "Lufthansa",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "DLH"
-      },
-      {
-        "aeroflyCode": "malaysia",
-        "name": "Malaysia",
-        "requirements": ["engine_pw", "option_density_low"],
-        "icaoCode": "MAS"
-      },
-      {
-        "aeroflyCode": "national",
-        "name": "National Airlines",
-        "requirements": ["engine_rr", "option_density_low"]
-      },
-      {
-        "aeroflyCode": "oman_air",
-        "name": "Oman Air",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "OMA"
-      },
-      {
-        "aeroflyCode": "philippines",
-        "name": "Philippines",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "qantas",
-        "name": "Qantas",
-        "requirements": ["engine_ge", "option_density_high"],
-        "icaoCode": "QFA"
-      },
-      {
-        "aeroflyCode": "rwandair",
-        "name": "RwandAir",
-        "requirements": ["engine_rr", "option_density_low"]
-      },
-      {
-        "aeroflyCode": "sas",
-        "name": "SAS",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "SAS"
-      },
-      {
-        "aeroflyCode": "scandinavian",
-        "name": "Scandinavian",
-        "requirements": ["engine_rr", "option_density_low"]
-      },
-      {
-        "aeroflyCode": "shenzhen",
-        "name": "Shenzhen Airlines",
-        "requirements": ["engine_rr"],
-        "icaoCode": "CSZ"
-      },
-      {
-        "aeroflyCode": "south_african",
-        "name": "South African",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "SAA"
-      },
-      {
-        "aeroflyCode": "srilankan",
-        "name": "SriLankan Airlines",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "star_alliance_air_canada",
-        "name": "Star Alliance",
-        "requirements": ["engine_rr", "option_density_low"]
-      },
-      {
-        "aeroflyCode": "swiss",
-        "name": "Swiss",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "SWR"
-      },
-      {
-        "aeroflyCode": "tway",
-        "name": "T'Way Air",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "thai",
-        "name": "Thai",
-        "requirements": ["engine_rr", "option_density_low"],
-        "icaoCode": "THA"
-      },
-      {
-        "aeroflyCode": "thomas_cook",
-        "name": "Thomas Cook",
-        "requirements": ["engine_rr", "option_density_high"]
-      },
-      {
-        "aeroflyCode": "turkish",
-        "name": "Turkish Airlines",
-        "requirements": ["engine_ge", "option_density_low"],
-        "icaoCode": "THY"
-      },
-      {
-        "aeroflyCode": "us_airways",
-        "name": "US Airways",
-        "requirements": ["engine_pw", "option_density_low"],
-        "icaoCode": "AWE"
-      },
-      {
-        "aeroflyCode": "virgin_atlantic",
-        "name": "Virgin Atlantic",
-        "requirements": ["engine_rr", "option_density_high"],
-        "icaoCode": "VIR"
-      },
-      {
-        "aeroflyCode": "xl",
-        "name": "XL",
-        "requirements": ["engine_ge", "option_density_high"]
-      }
-    ]
-  },
-  {
     "aeroflyCode": "mb339",
     "name": "MB-339",
     "nameFull": "Aermacchi MB-339",
@@ -1945,6 +1620,331 @@
         "name": "United",
         "requirements": ["engine_pw"],
         "icaoCode": "UAL"
+      }
+    ]
+  },
+  {
+    "aeroflyCode": "a330_300",
+    "name": "A330-300",
+    "nameFull": "Airbus A330-300",
+    "icaoCode": "A333",
+    "tags": [
+      "airplane",
+      "airliner",
+      "widebody",
+      "jet",
+      "flaps",
+      "retractable_gear",
+      "thrust_reverse",
+      "autopilot",
+      "autothrottle",
+      "winglets",
+      "pushback"
+    ],
+    "approachAirspeedKts": 150,
+    "cruiseAltitudeFt": 37000,
+    "cruiseSpeedKts": 488,
+    "maximumRangeNm": 8801,
+    "maximumLoadRangeNm": 4400,
+    "maximumFuelRangeNm": 8800,
+    "maximumFerryRangeNm": 8900,
+    "maximumFuelMassKg": 109185,
+    "maximumPayloadKg": 50000,
+    "maximumTakeoffMassKg": 242000,
+    "operatingEmptyMassKg": 125000,
+    "maximumPersonsOnBoard": 300,
+    "liveries": [
+      {
+        "aeroflyCode": "default",
+        "name": "Qatar",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "QTR"
+      },
+      {
+        "aeroflyCode": "aer_lingus",
+        "name": "Aer Lingus",
+        "requirements": ["engine_ge", "option_density_high"],
+        "icaoCode": "EIN"
+      },
+      {
+        "aeroflyCode": "air_asia",
+        "name": "Air Asia",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "AXM"
+      },
+      {
+        "aeroflyCode": "air_asia_x",
+        "name": "Air Asia X",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "air_canada",
+        "name": "Air Canada",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "ACA"
+      },
+      {
+        "aeroflyCode": "air_caraibes",
+        "name": "Air Caraibes",
+        "requirements": ["engine_pw", "option_density_high"],
+        "icaoCode": "FWI"
+      },
+      {
+        "aeroflyCode": "air_china",
+        "name": "Air China",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "CCA"
+      },
+      {
+        "aeroflyCode": "air_transat",
+        "name": "Air Transat",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "TSC"
+      },
+      {
+        "aeroflyCode": "asiana",
+        "name": "Asiana",
+        "requirements": ["engine_pw", "option_density_high"],
+        "icaoCode": "AAR"
+      },
+      {
+        "aeroflyCode": "batik",
+        "name": "Batik",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "BTK"
+      },
+      {
+        "aeroflyCode": "brussels",
+        "name": "Brussels",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "BEL"
+      },
+      {
+        "aeroflyCode": "cathay_pacific",
+        "name": "Cathay Pacific",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "CPA"
+      },
+      {
+        "aeroflyCode": "cebu_pacific",
+        "name": "Cebu Pacific",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "CEB"
+      },
+      {
+        "aeroflyCode": "china_southern",
+        "name": "China Southern",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "CSN"
+      },
+      {
+        "aeroflyCode": "delta",
+        "name": "Delta",
+        "requirements": ["engine_pw", "option_density_high"],
+        "icaoCode": "DAL"
+      },
+      {
+        "aeroflyCode": "discover",
+        "name": "Discover",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "OCN"
+      },
+      {
+        "aeroflyCode": "egyptair",
+        "name": "Egyptair",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "MSR"
+      },
+      {
+        "aeroflyCode": "eva_air",
+        "name": "Eva Air",
+        "requirements": ["engine_ge", "option_density_high"],
+        "icaoCode": "EVA"
+      },
+      {
+        "aeroflyCode": "fiji",
+        "name": "Fiji",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "FJI"
+      },
+      {
+        "aeroflyCode": "finnair",
+        "name": "Finnair",
+        "requirements": ["engine_ge", "option_density_low"],
+        "icaoCode": "FIN"
+      },
+      {
+        "aeroflyCode": "flypop",
+        "name": "Flypop",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "frenchbee",
+        "name": "Frenchbee",
+        "requirements": ["engine_pw", "option_density_high"],
+        "icaoCode": "FBU"
+      },
+      {
+        "aeroflyCode": "garuda_indonesia",
+        "name": "Garuda Indonesia",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "GIA"
+      },
+      {
+        "aeroflyCode": "hainan",
+        "name": "Hainan",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "CHH"
+      },
+      {
+        "aeroflyCode": "iberia",
+        "name": "Iberia",
+        "requirements": ["engine_ge", "option_density_low"],
+        "icaoCode": "IBE"
+      },
+      {
+        "aeroflyCode": "iberojet",
+        "name": "Iberojet",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "klm",
+        "name": "KLM",
+        "requirements": ["engine_ge", "option_density_low"],
+        "icaoCode": "KLM"
+      },
+      {
+        "aeroflyCode": "korean",
+        "name": "Korean Air",
+        "requirements": ["engine_pw", "option_density_high"],
+        "icaoCode": "KAL"
+      },
+      {
+        "aeroflyCode": "lion",
+        "name": "Lion Air",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "ltu",
+        "name": "LTU",
+        "requirements": ["engine_pw", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "lufthansa",
+        "name": "Lufthansa",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "DLH"
+      },
+      {
+        "aeroflyCode": "malaysia",
+        "name": "Malaysia",
+        "requirements": ["engine_pw", "option_density_low"],
+        "icaoCode": "MAS"
+      },
+      {
+        "aeroflyCode": "national",
+        "name": "National Airlines",
+        "requirements": ["engine_rr", "option_density_low"]
+      },
+      {
+        "aeroflyCode": "oman_air",
+        "name": "Oman Air",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "OMA"
+      },
+      {
+        "aeroflyCode": "philippines",
+        "name": "Philippines",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "qantas",
+        "name": "Qantas",
+        "requirements": ["engine_ge", "option_density_high"],
+        "icaoCode": "QFA"
+      },
+      {
+        "aeroflyCode": "rwandair",
+        "name": "RwandAir",
+        "requirements": ["engine_rr", "option_density_low"]
+      },
+      {
+        "aeroflyCode": "sas",
+        "name": "SAS",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "SAS"
+      },
+      {
+        "aeroflyCode": "scandinavian",
+        "name": "Scandinavian",
+        "requirements": ["engine_rr", "option_density_low"]
+      },
+      {
+        "aeroflyCode": "shenzhen",
+        "name": "Shenzhen Airlines",
+        "requirements": ["engine_rr"],
+        "icaoCode": "CSZ"
+      },
+      {
+        "aeroflyCode": "south_african",
+        "name": "South African",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "SAA"
+      },
+      {
+        "aeroflyCode": "srilankan",
+        "name": "SriLankan Airlines",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "star_alliance_air_canada",
+        "name": "Star Alliance",
+        "requirements": ["engine_rr", "option_density_low"]
+      },
+      {
+        "aeroflyCode": "swiss",
+        "name": "Swiss",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "SWR"
+      },
+      {
+        "aeroflyCode": "tway",
+        "name": "T'Way Air",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "thai",
+        "name": "Thai",
+        "requirements": ["engine_rr", "option_density_low"],
+        "icaoCode": "THA"
+      },
+      {
+        "aeroflyCode": "thomas_cook",
+        "name": "Thomas Cook",
+        "requirements": ["engine_rr", "option_density_high"]
+      },
+      {
+        "aeroflyCode": "turkish",
+        "name": "Turkish Airlines",
+        "requirements": ["engine_ge", "option_density_low"],
+        "icaoCode": "THY"
+      },
+      {
+        "aeroflyCode": "us_airways",
+        "name": "US Airways",
+        "requirements": ["engine_pw", "option_density_low"],
+        "icaoCode": "AWE"
+      },
+      {
+        "aeroflyCode": "virgin_atlantic",
+        "name": "Virgin Atlantic",
+        "requirements": ["engine_rr", "option_density_high"],
+        "icaoCode": "VIR"
+      },
+      {
+        "aeroflyCode": "xl",
+        "name": "XL",
+        "requirements": ["engine_ge", "option_density_high"]
       }
     ]
   },

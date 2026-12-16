@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.9.2] - 2026-12-16
+## [1.10.0] - 2026-12-16
 
 - Updating aircraft from current Aerofly FS 4
 - Updating airports from current Aerofly FS 4
