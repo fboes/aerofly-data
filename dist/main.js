@@ -1,10 +1,4 @@
-// @ts-check
-
-/**
- * @global
- * @type {any} mapboxgl
- */
-var mapboxgl;
+/* global mapboxgl */
 
 /**
  * @typedef {[string, string, number, number]} AirportFromJson
